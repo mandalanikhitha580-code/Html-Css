@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        @media only screen and (min-width:900px) {
+            .container {
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+            }
+
+            .card {
+                width: 300px;
+                border: 1px solid lightgrey;
+                padding: 20px;
+            }
+
+            .card-header {
+                margin-left: 30px;
+            }
+
+            .card-content>p {
+                text-align: justify;
+            }
+
+            .card-img {
+                width: 200px;
+                height: 180px;
+            }
+
+            .card-content>button {
+                padding: 10px;
+                border: none;
+                background-color: cadetblue;
+                color: white;
+                font-weight: 900;
+                border-radius: 10px;
+                margin-left: 70px;
+            }
+        }
+
+        @media only screen and (max-width:900px) {
+            .container {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .card {
+                margin-top: 20px;
+                width: 200px;
+                border: 1px solid lightgrey;
+                padding: 10px;
+            }
+
+            .card-header {
+                margin-left: 30px;
+            }
+
+            .card-content>p {
+                text-align: justify;
+            }
+
+            .card-img {
+                width: 100px;
+                height: 80px;
+            }
+
+            .card-content>button {
+                padding: 10px;
+                border: none;
+                background-color: cadetblue;
+                color: white;
+                font-weight: 900;
+                border-radius: 10px;
+                margin-left: 70px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="card-header">
+                <img class="card-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3_Mg_ewJbyD68-ACne7t40WYQG5BH866yHmZq16ENPSihAXy2jdBgWEMa&s=10"
+                    alt="">
+                <h3 class="card-title">Vizag</h3>
+            </div>
+
+            <div class="card-content">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae minima nostrum eius iure. Aperiam placeat odit harum ratione veritatis quas. Sunt quas, minus est quidem qui velit non porro veritatis?</p>
+
+                <dl>
+                    <dt>Price</dt>
+                    <dd>7000</dd>
+                    <dt>Date</dt>
+                    <dd>18th Dec 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>4 days</dd>
+                </dl>
+
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img class="card-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3_Mg_ewJbyD68-ACne7t40WYQG5BH866yHmZq16ENPSihAXy2jdBgWEMa&s=10"
+                    alt="">
+                <h3 class="card-title">Vizag</h3>
+            </div>
+
+            <div class="card-content">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae minima nostrum eius iure. Aperiam placeat odit harum ratione veritatis quas. Sunt quas, minus est quidem qui velit non porro veritatis?</p>
+
+                <dl>
+                    <dt>Price</dt>
+                    <dd>7000</dd>
+                    <dt>Date</dt>
+                    <dd>18th Dec 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>4 days</dd>
+                </dl>
+
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <img class="card-img"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3_Mg_ewJbyD68-ACne7t40WYQG5BH866yHmZq16ENPSihAXy2jdBgWEMa&s=10"
+                    alt="">
+                <h3 class="card-title">Vizag</h3>
+            </div>
+
+            <div class="card-content">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae minima nostrum eius iure. Aperiam placeat odit harum ratione veritatis quas. Sunt quas, minus est quidem qui velit non porro veritatis?</p>
+
+                <dl>
+                    <dt>Price</dt>
+                    <dd>7000</dd>
+                    <dt>Date</dt>
+                    <dd>18th Dec 2026</dd>
+                    <dt>Duration</dt>
+                    <dd>4 days</dd>
+                </dl>
+
+                <button>Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
